@@ -2,6 +2,7 @@ import streamlit as st
 from magazyn import generuj_towary, realizuj_ruch
 
 
+
 st.set_page_config(
     page_title="Magazyn towarów spożywczych — Etap 1",
     page_icon="🥫",
